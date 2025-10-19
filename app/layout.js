@@ -22,10 +22,8 @@ export default function RootLayout({ children }) {
           <main className="min-h-screen">
             {children}
           </main>
-          <footer className="bg-blue-50 py-12">
-            <div className="container mx-auto text-center text-gray-600 px-4">
-              <p>Copyright 2025 Finance Building</p>
-            </div>
+          <footer className="py-10 text-center text-gray-500 text-sm border-t border-gray-200 bg-white/70 backdrop-blur-lg">
+            © {new Date().getFullYear()} FinSight AI — All rights reserved.
           </footer>
         </body>
       </html>
