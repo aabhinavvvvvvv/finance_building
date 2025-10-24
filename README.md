@@ -127,14 +127,6 @@ Below is the high-level schema representation of FinSight AI’s database:
 | Charts | Recharts |
 | Deployment | Vercel |
 
----
-
-## 🧾 Example ER Diagram
-![Database ER Diagram](./assets/db-schema.png)
-
-*(Replace with your diagram path — the image you shared can go here.)*
-
----
 
 ## 🚀 Setup & Run Locally
 
